@@ -2,7 +2,7 @@ import { foodTruck } from "../fakeData/foodTruckDB.js";
 
 // Stage 1: Reading object properties
 //
-// Run this file with:  node exercises/stage-1-exercise.js
+// Run this file with:  node exercise/stage-1-exercise.js
 // Each console.log below shows the expected output as a comment.
 // Implement the functions until all outputs match.
 

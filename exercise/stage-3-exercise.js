@@ -2,7 +2,7 @@ import { menuItems, orders } from "../fakeData/foodTruckDB.js";
 
 // Stage 3: Finding one object with find()
 //
-// Run this file with:  node exercises/stage-3-exercise.js
+// Run this file with:  node exercise/stage-3-exercise.js
 // Each console.log below shows the expected output as a comment.
 // Implement the functions until all outputs match.
 //
@@ -18,6 +18,10 @@ import { menuItems, orders } from "../fakeData/foodTruckDB.js";
 // Expected output: { id: 2, name: "Double Engine", ... }
 
 function findMenuItemById(items, itemId) {
+return items.find((item) => item.id === itemId);
+  // เงื่อนไขในการค้นหาอยู่ตรงนี้ 
+
+
   // TODO: your code here
 }
 
@@ -31,6 +35,7 @@ console.log(findMenuItemById(menuItems, 2));
 // Expected output: { id: 5, name: "Spicy Gear Burger", ... }
 
 function findMenuItemByName(items, itemName) {
+  return items.find((item) => item.name === itemName);
   // TODO: your code here
 }
 
@@ -44,6 +49,7 @@ console.log(findMenuItemByName(menuItems, "Spicy Gear Burger"));
 // Expected output: { id: "ORD-002", customerName: "Somchai", status: "pending" }
 
 function findOrderById(orderList, orderId) {
+  return orderList.find((item) => item.id === orderId); 
   // TODO: your code here
 }
 
@@ -61,6 +67,12 @@ console.log(findOrderById(orders, "ORD-002"));
 //   getMenuItemNameById(menuItems, 99) → "Menu item not found"
 
 function getMenuItemNameById(items, itemId) {
+  if(itemId <= items.length ){
+  return items[itemId-1].name 
+  
+  }else{
+    return "Menu item not found"
+  }
   // TODO: your code here
 }
 

@@ -2,7 +2,7 @@ import { menuItems, orders } from "../fakeData/foodTruckDB.js";
 
 // Stage 4: Selecting multiple objects with filter()
 //
-// Run this file with:  node exercises/stage-4-exercise.js
+// Run this file with:  node exercise/stage-4-exercise.js
 // Each console.log below shows the expected output as a comment.
 // Implement the functions until all outputs match.
 //
@@ -17,6 +17,7 @@ import { menuItems, orders } from "../fakeData/foodTruckDB.js";
 // Expected output: one item — Neon Cola
 
 function getUnavailableItems(items) {
+  return items.filter((item) => item.isAvailable === false)
   // TODO: your code here
 }
 
@@ -30,6 +31,9 @@ console.log(getUnavailableItems(menuItems));
 // Expected output: Chrome Classic (180), Crispy Circuit Fries (90), Neon Cola (50)
 
 function getAffordableItems(items) {
+  
+    return items.filter((item) => item.price < 200 ).map(({ name, price }) => ({ name, price }));
+
   // TODO: your code here
 }
 
