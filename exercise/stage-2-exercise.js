@@ -13,6 +13,7 @@ import { menuItems } from "../fakeData/foodTruckDB.js";
 // Expected output: 5
 
 function countMenuItems(items) {
+  return items.length
   // TODO: your code here
 }
 
@@ -26,6 +27,7 @@ console.log(countMenuItems(menuItems));
 // Expected output: { id: 1, name: "Chrome Classic", category: "burger", price: 180, isAvailable: true, stock: 12 }
 
 function getFirstMenuItem(items) {
+  return items[0] 
   // TODO: your code here
 }
 
@@ -39,6 +41,7 @@ console.log(getFirstMenuItem(menuItems));
 // Expected output: "Chrome Classic"
 
 function getFirstItemName(items) {
+  return items[0].name 
   // TODO: your code here
 }
 
@@ -53,6 +56,9 @@ console.log(getFirstItemName(menuItems));
 // Expected output: { id: 5, name: "Spicy Gear Burger", ... }
 
 function getLastMenuItem(items) {
+  // let last = items.length - 1
+  return items[items.length - 1]
+
   // TODO: your code here
 }
 
@@ -66,6 +72,8 @@ console.log(getLastMenuItem(menuItems));
 // Expected output: 220
 
 function getLastItemPrice(items) {
+  // let last = items.length - 1
+  return items[items.length - 1].price 
   // TODO: your code here
 }
 
